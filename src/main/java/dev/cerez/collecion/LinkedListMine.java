@@ -1,15 +1,17 @@
 package dev.cerez.collecion;
 
-import lombok.Getter;
 import lombok.NonNull;
 import org.jetbrains.annotations.Contract;
 
-import java.util.*;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
+import java.util.ListIterator;
 
 public class LinkedListMine<T> implements List<T> {
 
-    private Node firstNode;
-    private Node lastNode;
+    protected Node firstNode;
+    protected Node lastNode;
 
     private int size;
 
@@ -270,7 +272,7 @@ public class LinkedListMine<T> implements List<T> {
         return x;
     }
 
-    private class Node{
+    protected class Node{
         public T data;
         public Node next;
         public Node prev;
