@@ -2,9 +2,8 @@ package dev.cerez.collecion;
 
 public class StackListMine<T> extends LinkedListMine<T> implements Stack<T> {
 
-
     @Override
-    public void stack(T object) {
+    public void push(T object) {
         addFirst(object);
     }
 

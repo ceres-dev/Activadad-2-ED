@@ -1,8 +1,10 @@
 package dev.cerez.collecion;
 
-public interface Stack<T> {
+import java.util.List;
 
-    void stack(T object);
+public interface Stack<T> extends List<T> {
+
+    void push(T object);
 
     T peek();
 
