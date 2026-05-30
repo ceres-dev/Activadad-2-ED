@@ -28,6 +28,20 @@ protected class Node{
     }
 }
 ```
+```mermaid
+flowchart LR
+    Node1-- next -->Node2
+    Node2-- prev -->Node1
+
+    Node2-- next -->Node3
+    Node3-- prev -->Node2
+
+    Node3-- next -->Node4
+    Node4-- prev -->Node3
+
+    Node4-- next -->End[null]
+    Node1-- prev -->Start[null]
+```
 Esto permite recorrer la lista en ambos sentidos (adelante y atrás).
 ## Cómo se agregan elementos
 
